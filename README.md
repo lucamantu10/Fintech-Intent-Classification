@@ -13,6 +13,7 @@ A bank's support inbox receives thousands of short, informal messages a day. Sen
 - 9,993 labelled customer messages in `data/train.csv`, 77 intents, 35 to 187 messages per intent
 - 3,076 unlabelled messages in `data/test.csv`
 - Messages are short: 12 words on average
+- Source: the messages and intents come from [BANKING77](https://github.com/PolyAI-LDN/task-specific-datasets) by PolyAI (Casanueva et al., 2020, "Efficient Intent Detection with Dual Sentence Encoders"), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This copy uses a competition-style split (hashed ids, unlabelled test set), so row counts differ slightly from the original 10,003 / 3,080.
 
 ## Approach
 
